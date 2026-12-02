@@ -1,5 +1,5 @@
 ---
-title: "Bike Skills Coach"
+title: "Bike Education Coach"
 permalink: /bike-skills-coach/
 date: 2026-07-05
 # reminder: chronological layout

@@ -9,7 +9,7 @@ categories:
   - Bike Tours
   - Bike Maps
   - Reflections
-  - Bike Safety Coach
+  - Bike Education
   - E-Bike Lending Library
   - Bikes and Gear
   - Around Boston
