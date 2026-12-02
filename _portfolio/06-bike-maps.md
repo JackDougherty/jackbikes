@@ -8,10 +8,10 @@ taxonomy: Bike Maps
 entries_layout: grid
 header:
   teaser: images/portfolio/bike-maps-600x400.jpg
-excerpt: "Sharing bike-friendly routes around Boston plus tours in US & beyond"
+excerpt: "Sharing bike-friendly routes around Boston and beyond"
 ---
 
-Sharing bike-friendly routes around Boston, and maps from my bike tours around US, Canada, and Europe.
+Sharing bike-friendly routes around Boston, plus maps from my bike tours around US, Canada, and Europe.
 
 ### Boston-area bike maps
 Bike-friendly routes from Roslindale thru the Arboretum [Download PDF map](/images/2026/roslindale-thru-arboretum.pdf)
