@@ -10,6 +10,6 @@ header:
   teaser: images/portfolio/safer-streets-600x400.jpg
 excerpt: "Advocating to improve walking & biking & public transit"
 ---
-{% include figure image_path="images/portfolio/safer-streets-600x400.jpg" alt="safer streets for all" caption="Mass. Crash Map screenshot" %}{: .align-center style="width:90%;"}
+{% include figure image_path="images/portfolio/safer-streets-600x400.jpg" alt="safer streets for all" caption="Zoomed-in view of our [Massachusetts Crash Map](https://picturedigits.github.io/mass-crash-map)" %}{: .align-center style="width:90%;"}
 
-Advocating to improve walking, biking, and public transit.
+Let's work together to improve walking, biking, and public transit for everyone.
