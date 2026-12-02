@@ -8,12 +8,12 @@ date: 2026-07-08
 # entries_layout: grid
 header:
   teaser: images/portfolio/minivan-camper-600x400.jpg
-excerpt: "How we converted our minivan into a two-person camper"
+excerpt: "How we convert our minivan into a two-person camper"
 ---
 
 *Originally posted as a pandemic project in 2021*
 
-We built a minivan camper that slides into 2016 Toyota Sienna to give us more flexibility for long-weekend trips and long-distance bike touring. Our custom design features a small kitchen and refrigerator, a portable power station with a solar panel, and a couch that converts into a full-size bed. Watch our [first-stage build YouTube video from January 2021](https://youtu.be/_hmhEr1s7F0):
+We built a minivan camper that slides into 2016 Toyota Sienna to give us more flexibility for long-weekend trips and bike travels. Our custom design features a small kitchen and refrigerator, a portable power station with a solar panel, and a couch that converts into a full-size bed. Also, when it's not camping season, it's relatively easy to switch it back into a 5-passenger vehicle. Watch our [first-stage build YouTube video from January 2021](https://youtu.be/_hmhEr1s7F0):
 
 {% include video id="_hmhEr1s7F0" provider="youtube" %}
 
