@@ -8,7 +8,7 @@ taxonomy: Bike Maps
 entries_layout: grid
 header:
   teaser: images/portfolio/bike-maps-600x400.jpg
-excerpt: "Sharing routes in Boston & beyond"
+excerpt: "Sharing bike-friendly routes around Boston plus tours in US & beyond"
 ---
 
 Sharing bike-friendly routes around Boston, and maps from my bike tours around US, Canada, and Europe.
