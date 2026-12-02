@@ -1,7 +1,7 @@
 ---
 title: "Bike Maps"
 permalink: /bike-maps/
-date: 2026-07-03
+date: 2026-07-06
 # reminder: chronological layout
 layout: category
 taxonomy: Bike Maps

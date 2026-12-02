@@ -8,7 +8,7 @@ date: 2026-07-08
 # entries_layout: grid
 header:
   teaser: images/portfolio/minivan-camper-600x400.jpg
-excerpt: "How we converted our minivan into a camper"
+excerpt: "How we converted our minivan into a two-person camper"
 ---
 
 *Originally posted as a pandemic project in 2021*

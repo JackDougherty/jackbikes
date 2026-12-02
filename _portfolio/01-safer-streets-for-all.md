@@ -8,8 +8,8 @@ taxonomy: Safer Streets for All
 entries_layout: grid
 header:
   teaser: images/portfolio/safer-streets-600x400.jpg
-excerpt: "Improving walk & bike & transit"
+excerpt: "Advocating to improve walking & biking & public transit"
 ---
-{% include figure image_path="images/portfolio/safer-streets-600x400.jpg" alt="safer streets for all" caption="Mass Crash Map screenshot" %}{: .align-center style="width:90%;"}
+{% include figure image_path="images/portfolio/safer-streets-600x400.jpg" alt="safer streets for all" caption="Mass. Crash Map screenshot" %}{: .align-center style="width:90%;"}
 
-Let's work together to improve walking & biking & transit for all.
+Advocating to improve walking, biking, and public transit.
