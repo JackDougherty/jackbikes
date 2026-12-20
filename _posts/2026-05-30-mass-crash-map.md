@@ -1,8 +1,8 @@
 ---
-title: "BCU Labs’ New Interactive 'Mass Crash Map' Highlights Why We Need Safer Infrastructure Now"
+title: "BCU Labs’ New Interactive 'Massachusetts Crash Map' Highlights Why We Need Safer Infrastructure Now"
 date: 2026-05-30
 permalink: /mass-crash-map-2026/
-excerpt: "The mission of Boston Cyclists Union Labs is to draw insight and tell stories with the wealth of available data, such as our newest tool, the Mass Crash Map."
+excerpt: "The mission of Boston Cyclists Union Labs is to draw insight and tell stories with the wealth of available data, such as our newest tool, the Massachusetts Crash Map."
 categories:
   - Safer Streets for All
   - Around Boston
@@ -21,7 +21,7 @@ While the 38 deaths we mourned are far too many, we realized after planning the 
 
 The true toll of traffic violence is even higher than the 38 deaths we mourned in May; our research shows **63 deaths of vulnerable road users** to date since Mayor Wu took office. The mission of [BCU Labs](https://labs.bostoncyclistsunion.org/) is to draw insight and tell stories with the wealth of available data, and we’ve been building tools to accomplish this (for example, the [BCU Labs Stress Map](https://labs.bostoncyclistsunion.org/stressmap/) was created to help guide your rides via the calmest routes across the Boston region). Our goal with the launch of the [BCU Labs Massachusetts Crash Map](https://labs.bostoncyclistsunion.org/crashes/) is to help **sharpen your activism**.
 
-{% include figure image_path="images/2026/bcu-may/figure2.jpg" caption="Click to [explore the full-size interactive Massachusetts Crash Map](https://picturedigits.github.io/mass-crash-map). Controls on the left let you visualize the data that displays in a heat map to the right. As you zoom in you can see individual icons that show specific crash incidents. Clicking on an incident will give detailed information about the crash. Copy and paste the URL to share your display with others." %}{: .align-center style="width:70%;"}
+{% include figure image_path="images/2026/bcu-may/figure2.jpg" caption="Click to [explore the full-size interactive Massachusetts Crash Map](https://picturedigits.github.io/mass-crash-map). Controls on the left let you visualize the data that displays in a heat map to the right. As you zoom in you can see individual icons that show specific crash incidents. Clicking on an incident will give detailed information about the crash. Copy and paste the URL to share your display with others." %}{: .align-center style="width:90%;"}
 
 With this map, you can easily visualize where crashes happen: within your neighborhood, city/town, or even across the state. Once we can start to see these patterns or problem areas appear as hotspots on the map, we can use these visuals to speak up and advocate for change.
 
@@ -50,7 +50,7 @@ Using this interactive map you can:
 
 (Learn more about data, definitions, and disclaimers in the [Map Crash Map repository on GitHub](https://github.com/Picturedigits/mass-crash-map#data).)
 
-{% include figure image_path="images/2026/bcu-may/figure3.jpg" caption="BU Spark! and BCU Labs collaborators (L to R): Alan Shao, Scott Kilcoyne, Jack Dougherty, Suhani Kapoor, Thomas Shin, Ethan Freshman, Kostas Ilias, Nicole Liu." %}{: .align-center style="width:70%;"}
+{% include figure image_path="images/2026/bcu-may/figure3.jpg" caption="BU Spark! and BCU Labs collaborators (L to R): Alan Shao, Scott Kilcoyne, Jack Dougherty, Suhani Kapoor, Thomas Shin, Ethan Freshman, Kostas Ilias, Nicole Liu." %}{: .align-center style="width:90%;"}
 
 While working on the crash map data, we discovered that public data sources do not necessarily report the same crashes, meaning that total fatalities are higher than we understood from the [Boston Vision Zero database](https://www.boston.gov/departments/transportation/vision-zero) when planning the Ride of Silence. When we compared Boston Vision Zero data to the [MassDOT Crash Impact database](https://apps.crashdata.dot.mass.gov/cdp/home), we found that they reported different numbers of crashes that included fatalities.
 
@@ -68,7 +68,7 @@ People who use bikes in the Boston area know that **safety is more than dots on 
 
 Traffic violence is a public health crisis that affects all of us, with both a [high personal cost](https://www.safestreetsmass.org/) and a [shared societal cost](https://www.transportation.gov/research-and-technology/state-state-crash-data-and-economic-cost-index) (estimated to be 5 billion dollars annually in Massachusetts). Now 4 years from our Vision Zero deadline of 2030, [traffic crashes and deaths in Boston remain stubbornly high](https://jamespiccirilli.substack.com/p/a-decade-on-bostons-vision-zero-promise), along with the economic and social costs of traffic violence. Every dot on the map is a life affected or ended by traffic violence. By implementing traffic calming and creating “complete streets”, every life saved is a story that gets to continue.
 
-{% include figure image_path="images/2026/bcu-may/figure4.jpg" caption="Headlines on recent fatal crashes, published by Universal Hub (March 26, 2023), Obituary of Noah Curtis Greany (January 12, 2025), Boston Globe (February 2019)." %}{: .align-center style="width:90%;"}
+{% include figure image_path="images/2026/bcu-may/figure5.jpg" caption="Headlines on recent fatal crashes, published by Universal Hub (March 26, 2023), Obituary of Noah Curtis Greany (January 12, 2025), Boston Globe (February 2019)." %}{: .align-center style="width:90%;"}
 
 After the 2025 Ride of Silence, known as “[Gracie’s Ride](https://bostoncyclistsunion.org/gracies-ride-a-vigil-to-end-traffic-violence-in-boston)” in memory of 4 year old Gracie Gancheva killed by a pickup truck driver in the Seaport, **Boston Cyclists Union recommended that Boston adopt the** [**Strong Towns “Crash Analysis Studio” framework**](https://www.strongtowns.org/crashstudio). This framework elevates a crash to a systemic failure and an opportunity to analyze and address the factors that led to the crash or death, in order to prevent future crashes of this type, at this location.
 
