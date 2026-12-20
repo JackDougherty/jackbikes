@@ -27,7 +27,7 @@ To solve this puzzle, BCU reached out to [Boston University Spark!](https://www.
 
 Our big challenge in merging the crash reports from MassDOT and BVZ was the lack of a common identification number. Police officers filed their crash reports one way on the MassDOT system, while EMS workers logged their calls another way on the BVZ system, and the two are entirely separate. But the data held clues to help us identify likely matches. Each crash record contained a timestamp when the agency was notified, and in most cases, the location of the crash (recorded as a street address, nearest intersection, or geocoordinates), as shown in Figure 1.
 
-{% include figure image_path="images/2026/bcu-dec/figure1.jpg" alt="figure" %}{: .align-center style="width:80%;"}
+{% include figure image_path="images/2026/bcu-dec/figure1.jpg" alt="figure" %}{: .align-center style="width:90%;"}
 
 Using these timestamp and location clues, BU Spark! students wrote code to merge the MassDOT and BVZ crashes and remove likely duplicates. But this step was not as straightforward as it seems. First, police and EMS were not always called at the same time, so timestamps may be close but not identical. Second, about 2 percent (509) of the MassDOT crashes had no useful location data so we could not match them to BVZ data; nearly all of these incomplete reports came from State Police (92 percent), not local Boston police. Third, even when crashes included usable locations, police officers and EMS workers sometimes entered different types of data (such as the street address versus the nearest intersection), which produced proximate but not identical matches. To address all of these issues, the students designed a gradient-boosted confidence scoring model that compared thousands of possible pairs of MassDOT and BVZ crashes to identify the most likely matches. Overall, we have high confidence in our matched pairs, which have a median timestamp gap of 6 minutes, and a median location gap of 7 meters.
 
@@ -35,23 +35,23 @@ Using these timestamp and location clues, BU Spark! students wrote code to merge
 
 When we merged over 27,000 MassDOT crashes and over 17,000 BVZ crashes in Boston from 2021 to 2025, and then identified and removed likely duplicates, only 15 percent appeared in both datasets. This surprised us because of the magnitude of what each government agency is missing. Over three-quarters of MassDOT police reports did not appear in BVZ, and over two-thirds of BVZ EMS reports did not appear in MassDOT. When we found likely duplicate crashes, we kept the MassDOT entry in the merged total because the state database contains richer details and is considered the more comprehensive source. But adding 11,758 non-duplicated BVZ EMS reports to the 21,355 non-duplicated MassDOT police reports yielded in a combined total of 38,973 crashes in Boston from 2021 to 2025, or **43 percent more than MassDOT data alone**, as shown in Figures 2 and 3. On their own, neither the state nor the city data shows the full picture of street safety in Boston.
 
-{% include figure image_path="images/2026/bcu-dec/figure2.jpg" alt="figure" %}{: .align-center style="width:80%;"}
+{% include figure image_path="images/2026/bcu-dec/figure2.jpg" alt="figure" %}{: .align-center style="width:90%;"}
 
-{% include figure image_path="images/2026/bcu-dec/figure3.jpg" alt="figure" %}{: .align-center style="width:80%;"}
+{% include figure image_path="images/2026/bcu-dec/figure3.jpg" alt="figure" %}{: .align-center style="width:90%;"}
 
 **Both the state and city data undercount the number of crashes that really happen in Boston.** Each year, BVZ EMS reports over 3,000 crashes, and MassDOT police reports nearly 6,000 crashes inside the city boundaries. But our non-duplicated combined total found around 7,800 crashes per year. Trends in our crash data vary over time depending on your starting point. We began our data collection in 2021 to reduce the impact of the pandemic, so when counting from 2021 to 2025, police-reported MassDOT crashes rose 37 percent while EMS-recorded BVZ crashes fell 13 percent. However, in our conversations with MassDOT and BVZ officials we learned that Boston police crash reporting methods significantly improved beginning around 2022. So if looking solely from 2022 to 2025, both of those trend lines are flatter, as shown in Figure 4.
 
-{% include figure image_path="images/2026/bcu-dec/figure4.jpg" alt="figure" %}{: .align-center style="width:80%;"}
+{% include figure image_path="images/2026/bcu-dec/figure4.jpg" alt="figure" %}{: .align-center style="width:90%;"}
 
 ### Who’s Missing in the MassDOT Data?
 
 When looking at the mode of transportation in our merged records, we found most of Boston’s crashes involving cyclists or pedestrians appear only in the BVZ EMS data (71 and 68 percent, respectively), not the MassDOT police data. In other words, MassDOT did not include 1,218 crashes involving cyclists and 1,857 crashes involving pedestrians from 2021 to 2025. In contrast, MassDOT police reports were more likely to count vehicle-only crashes than BVZ data, as shown in Figure 5. The higher share of vehicle-only crashes in MassDOT data makes sense because it includes State Police (who report crashes on interstate and state highways) as well as local Boston police (who report crashes on city streets). Also, we understand that when State Police arrive at vehicle-only crashes with possible injuries on interstate and state highways, they may call a different ambulance service other than Boston EMS. Still, the large gap between cyclist and pedestrian crash reports in BVZ compared to MassDOT is striking.
 
-{% include figure image_path="images/2026/bcu-dec/figure5.jpg" alt="figure" %}{: .align-center style="width:80%;"}
+{% include figure image_path="images/2026/bcu-dec/figure5.jpg" alt="figure" %}{: .align-center style="width:90%;"}
 
 We also examined where EMS-only crash reports tend to be located in Boston, and identified two neighborhoods where geographic patterns stood out. In Roslindale, 54 percent of merged total crashes appear only in EMS data, and in Roxbury that figure was 52 percent. Both of these figures are higher than the citywide total of 43 percent of EMS-only crashes in our merged data, as shown in Figure 6. While it’s possible that other Boston neighborhoods are more likely to include interstate and state highways (where State Police crash reports are more likely to appear in MassDOT than BVZ data), our study did not involve a detailed spatial analysis to test these hypotheses.
 
-{% include figure image_path="images/2026/bcu-dec/figure6.jpg" alt="figure" %}{: .align-center style="width:80%;"}
+{% include figure image_path="images/2026/bcu-dec/figure6.jpg" alt="figure" %}{: .align-center style="width:90%;"}
 
 ### Why Two Databases Look Different
 
