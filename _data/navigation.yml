@@ -2,11 +2,7 @@
 main:
 - title: "Home"
   url: /
-- title: "All Posts"
+- title: "All Posts by Year"
   url: /posts/
-- title: "Safer Streets"
-  url: /categories/#safer-streets
-- title: "Tours"
-  url: /categories/#bike-tours
-- title: "Maps"
-  url: /categories/#bike-maps
+- title: "All Posts by Category"
+  url: /categories/
